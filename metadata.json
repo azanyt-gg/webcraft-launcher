@@ -1,6 +1,0 @@
-{
-  "name": "Webcraft",
-  "description": "Minecraft-styled browser Eaglercraft launcher powered by the gg-launcher.ai.studio version & client catalog.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
